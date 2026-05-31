@@ -91,8 +91,8 @@ async function main() {
         result = { _dry_run: true, action: 'authenticate', url: `${BASE_URL}/authenticate`, jwt: '***' }
         break
       }
-      const token = await authenticate()
-      result = { jwt: token }
+      await authenticate()
+      result = { authenticated: true }
       break
     }
 
@@ -188,7 +188,7 @@ async function main() {
       result = {
         error: 'Unknown command',
         usage: {
-          auth: 'auth — authenticate and get JWT token',
+          auth: 'auth — verify authentication',
           contacts: {
             search: 'contacts search [--job-title <t>] [--company <c>] [--location <l>] [--seniority <s>] [--department <d>] [--page <n>]',
             enrich: 'contacts enrich --email <email> | --person-id <id>',
