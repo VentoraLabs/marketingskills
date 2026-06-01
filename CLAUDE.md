@@ -147,3 +147,14 @@ If a role has a fixed model in the active Codex runtime, use the best available 
 ## AI Agent Orchestration
 
 AI agent instances operating in this repository are orchestrators. They must delegate exploration, implementation, verification, and other execution work to sub-agents whenever the work can be cleanly scoped, preserving the orchestrator's context window for coordination, integration, and final judgment.
+
+## Required marketing copy pass
+
+For this repo, all marketing copy must pass through both writing checks before completion:
+
+1. Use the `humanizer` skill to remove AI-sounding, bloated, or generic copy.
+2. Use the `third-grade-copy` skill to rewrite and audit the result for a third-grade reading level.
+
+This applies to landing pages, hero copy, CTAs, pricing copy, onboarding copy, emails, ads, popups, social copy, SEO pages, and user-facing UI text that sells, explains, persuades, activates, or reassures.
+
+Do not apply this rule to code identifiers, logs, API docs, technical docs for developers, exact legal text, database values, or user-generated content unless the user asks.
